@@ -1,0 +1,55 @@
+.navbar {
+  background-color: #1F2937; /* charcoal */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+}
+
+.navbar-left {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.navbar-center {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  color: #D1D5DB;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: white;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.role-badge {
+  background-color: #374151;
+  padding: 4px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.logout-btn {
+  border: 1px solid #9CA3AF;
+  background: transparent;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #374151;
+}

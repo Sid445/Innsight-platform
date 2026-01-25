@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  background-color: #F8FAFC; /* light gray */
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.page-container {
+  padding: 24px 32px;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
